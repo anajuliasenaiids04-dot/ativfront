@@ -1,0 +1,87 @@
+ body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 500px;
+    width: 100%;
+}
+
+button {
+    background-color: #28a745; /* Cor verde para destacar */
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 1.0s;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.mural-container {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 5px;
+    min-height: 100px;
+}
+
+.post-title {
+    color: #333;
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-transform: capitalize; /* Deixa a primeira letra maiúscula */
+}
+
+.post-body {
+    color: #666;
+    line-height: 1.6;
+}
+
+.placeholder-text {
+    color: #999;
+    font-style: italic;
+}
+
+.error-message {
+    color: #721c24;
+    background-color: #f8d7da;
+    border: 1px solid #f5c6cb;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+/* Estilização do Spinner de Carregamento (Bônus) */
+.spinner {
+    border: 4px solid rgba(0, 0, 0, 0.1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border-left-color: #28a745;
+    animation: spin 1s linear infinite;
+    margin: 20px auto 0 auto;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.hidden {
+    display: none;
+}
